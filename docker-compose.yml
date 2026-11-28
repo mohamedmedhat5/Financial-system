@@ -7,7 +7,9 @@ services:
       - "5000:5000"
 
     environment:
-      HF_TOKEN: ${HF_TOKEN}
+      GEMINI_API_KEY: ${GEMINI_API_KEY}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      FINWISE_TIMEZONE: ${FINWISE_TIMEZONE:-Africa/Cairo}
 
     volumes:
       - ./instance:/app/instance
